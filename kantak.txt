@@ -1066,3 +1066,4 @@ Zkia	Urtea	Data	Ordua	Igorlea	Izena	URL	Artista	Abestia
 1065	2026	23/11/2026	07:00	BB	BuB	https://youtu.be/9s-UZ4cy1tw	Peiremans+	Pain Batean Loiolan
 1066	2026	29/11/2026	08:14	BB	BuB	https://youtu.be/aufMjSZUopo	Fontaines D.C.	Japan
 1067	2026	30/11/2026	07:21	BB	BuB	https://youtu.be/TvnYmWpD_T8	Prince	Purple Rain
+1068	2026	07/12/2026	07:32	BB	BuB	https://youtu.be/RN7KQ88p2fI	Florence Road	Break The Girl
