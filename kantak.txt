@@ -1068,4 +1068,5 @@ Zkia	Urtea	Data	Ordua	Igorlea	Izena	URL	Artista	Abestia
 1067	2026	30/11/2026	07:21	BB	BuB	https://youtu.be/TvnYmWpD_T8	Prince	Purple Rain
 1068	2026	07/12/2026	07:32	BB	BuB	https://youtu.be/RN7KQ88p2fI	Florence Road	Break The Girl
 1069	2026	14/12/2026	06:41	BB	BuB	https://youtu.be/j75ww-asZRo	Morphine	Tomorrow
+1070	2026	21/12/2026	08:41	BB	BuB	https://youtu.be/rjBS5Ft-PeQ	Courtney Barnett	Another Beautiful Day
 
