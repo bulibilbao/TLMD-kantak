@@ -1070,3 +1070,5 @@ Zkia	Urtea	Data	Ordua	Igorlea	Izena	URL	Artista	Abestia
 1069	2026	14/12/2026	06:41	BB	BuB	https://youtu.be/j75ww-asZRo	Morphine	Tomorrow
 1070	2026	21/12/2026	08:41	BB	BuB	https://youtu.be/rjBS5Ft-PeQ	Courtney Barnett	Another Beautiful Day
 1071	2026	28/12/2026	09:41	BB	BuB	https://youtu.be/zagubLXvog8	Mildred	Hardcore Of Beauty
+1072	2026	31/12/2026	10:00	BB	BuB	https://youtu.be/8kcEjeU6lBM	Foo Fighters	Next Year
+
